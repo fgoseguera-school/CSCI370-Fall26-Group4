@@ -2,14 +2,9 @@
 Tracklist: A Music Database - Phase 5 Application Interface
 Streamlit + psycopg2 + PostgreSQL
 
-Run:  streamlit run tracklist_app.py
-Needs: pip install streamlit psycopg2-binary pandas
-Assumes the schemas/tables/views from earlier phases:
-  spotify.track(track_id PK, track_name, track_artist FK, track_popularity,
-                track_album_id FK, playlist_id FK, ...)
-  spotify.artist(track_artist PK, ...)
-  spotify.playlist(playlist_id PK, playlist_name, playlist_genre, playlist_subgenre)
-  public.v_genre_leaderboard (view from Phase 4, #7)
+ Run by: py -m streamlit run "$HOME\Downloads\tracklist_app.py"
+ 
+ Uses views from earlier phases
 """
 import secrets
 from contextlib import closing
